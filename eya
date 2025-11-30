@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> {
+    <meta charset="UTF-8">
+    <meta name="v
+    padding: 20px 0;
+  }
+  
+  .header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-align: center;
+  }
+  
+  .nav-links {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+  }
+  
+  .nav-links li {
+    display: inline;
+    margin: 0 10px;
+  iewport" content="width=device-width, initial-scale=1.0">
+    <title>about us</title>
+  }
+  .<style>
+    /* styles.css */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+  }
+  
+  .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .header {
+    background-color:burlywood;
+    color: white;
+    padding: 20px 0;
+  }
+  
+  .header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-align: center;
+  }
+  
+  .nav-links {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+  }
+  
+  .nav-links li {
+    display: inline;
+    margin: 0 10px;
+  }
+  
+  .nav-links a {
+    color: white;
+    text-decoration: none;
+  }
+  
+  .nav-links a.active {
+    text-decoration: underline;
+  }
+  
+  .about-us {
+    background-color: #f4f4f4;
+    padding: 50px 20px;
+    text-align: center;
+  }
+  
+  .about-us h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  
+  .footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+  }
+  
+  .footer a {
+    color: burlywood;
+    text-decoration: none;
+  }
+
+  </style>
+  
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+          <h1 class="logo">Coffee Lap</h1>
+          <nav>
+            <ul class="nav-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="menu.html">Menu</a></li>
+              <li><a href="about.html" class="active">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+      </header>
+    
+      <main>
+        <section class="about-us">
+          <div class="container">
+            <h2>About Us</h2>
+            <p>Welcome to Coffee Lap, your neighborhood coffee shop dedicated to serving the finest coffee and pastries. Our mission is simple: to provide a cozy space where everyone can enjoy a moment of peace, a great cup of coffee, and warm connections.</p>
+            <p>Since opening our doors in 2015, we have proudly partnered with local roasters and bakers to bring you the freshest and most delicious ingredients. Whether you’re grabbing a quick espresso or settling in with a book and a latte, we’re here to make your day brighter.</p>
+            <p>Thank you for being a part of our story. Come visit us and see why Coffee Lap. is more than just a coffee shop — it’s your home away from home.</p>
+          </div>
+        </section>
+      </main>
+    
+      <footer class="footer">
+        <div class="container">
+          <p>&copy; 2024 Coffee LAP. All rights reserved.</p>
+          <p>Follow us on 
+            <a href="#">Instagram</a>, 
+            <a href="#">Facebook</a>, and 
+            <a href="#">Twitter</a>.
+          </p>
+        </div>
+      </footer>
+    </body>
+    </html>
+</body>
